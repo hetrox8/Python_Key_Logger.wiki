@@ -1,0 +1,2 @@
+🌟 Thank you for your support! 🌟
+Your contributions help us improve and maintain the Keylogger project. If you find our software valuable, consider [sponsoring us](https://github.com/sponsors/hetrox8) or making a donation. We appreciate your generosity!
